@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" contect="width=device-width, initial-scale= 1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products -Ecommerce store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!---------------- HEADER ---------------->
+    <div class="container">
+        <div class="navbar">
+
+            <div class="logo">
+                <img src="images/Logo storee.jpg" width="125px">
+            </div>
+
+            <nav>
+                <ul id="menuitems">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="products.html">PRODUCTS</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="account.html">ACCOUNT</a></li>
+                </ul>
+            </nav>
+
+            <img src="images/Screenshot_20251121_092607_Chrome.jpg" width="30px" height="30px">
+            <img src="images/Menu icon_Chrome.jpg" class="menu-icon" onclick="menutoggle()">
+        </div>
+        <div>
+
+<div class="small-container">
+    <div class="row row-2">
+        <h2>All products</h2>
+        <select>
+            <option>default shorting</option>
+            <option>short by price</option>
+            <option>short by popularity</option>
+            <option>short by rating</option>
+            <option>short by sale</option>
+        </select>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col-4">
+            <img src="images/smartwatch1.jpg">
+            <h4>Smartwatch</h4>
+            <p>R199.99</p>
+        </div>
+
+        <div class="col-4">
+            <img src="images/btspeaker1.webp">
+            <h4>Bluetooth Speaker</h4>
+            <p>R299.99</p>
+        </div>
+
+        <div class="col-4">
+            <img src="images/fitness03.jpg">
+            <h4>Fitness Tracker</h4>
+            <p>R189.99</p>
+        </div>
+
+        <div class="col-4">
+            <img src="images/portablech 2.webp">
+            <h4>Portable Charger</h4>
+            <p>R199.99</p>
+        </div>
+        <div class="col-4">
+            <img src="images/headphone2.jpg">
+            <h4>Headphones</h4>
+            <p>R199.99</p>
+        </div>
+
+<div class="row">
+
+    <div class="col-4">
+        <img src="images/31dbmu3MTqL._AC_SY1000_.jpg">
+        <h4>Smartwatch</h4>
+        <p>R199.99</p>
+    </div>
+
+    <div class="col-4">
+        <img src="images/bluetooths2.jpg">
+        <h4>Bluetooth Speaker</h4>
+        <p>R299.99</p>
+    </div>
+
+    <div class="col-4">
+        <img src="images/fwatch2.jpg">
+        <h4>Fitness Tracker</h4>
+        <p>R189.99</p>
+    </div>
+
+    <div class="col-4">
+        <img src="images/portablech 2.webp">
+        <h4>Portable Charger</h4>
+        <p>R199.99</p>
+    </div>
+
+</div>
+
+ <div class="page-btn">
+    <span>1</span>
+    <span>2</span>
+    <span>3</span>
+    <span>4</span>
+    <span>&#8594;</span>
+ </div>
+    </div>
+
+<!---------------- OFFER ---------------->
+<div class="offer">
+    <div class="small-container">
+        <div class="row">
+
+            <div class="col-2">
+                <img src="images/fitnesstracker2.jpg" class="offer-img">
+            </div>
+
+            <div class="col-2">
+                <p>Exclusive Available In Store</p>
+                <h1>Smart Brands For You!</h1>
+                <small>Smart brand available now at 40% discount.</small>
+                <br><br>
+                <a href="" class="btn">Buy Now &#8594;</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</div>
+
+<!---------------- FOOTER ---------------->
+<div class="footer">
+    <div class="container">
+        <div class="row">
+
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p>Download App for Android and iOS mobile phones</p>
+                <p>App store</p>
+                <p>Google app</p>
+            </div>
+
+            <div class="footer-col-2">
+                <p>Our purpose is to make sport accessible to everyone.</p>
+            </div>
+
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Return Policy</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+
+            <div class="footer-col-4">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                    <li>YouTube</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright"> copyright 2025-  Easy Tutorial</p>
+    </div>
+</div>
+
+<!---------------- js for toggle menu---------------->
+<script>
+    var menuiteams= document.getElementById("menuiteams");
+
+    menuiteams.style.maxHeight= "0px";
+
+    function menutoggle(){
+        if(menuiteams.style.maxHeight== "0px")
+                {
+                menuiteams.style.maxHeight== "200px"
+                }
+            else
+                {
+                enuiteams.style.maxHeight== "0px"
+                }
+}
+</script>
+</body>
+</html>

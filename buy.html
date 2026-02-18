@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ecommerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!---------------- HEADER ---------------->
+<div class="header">
+    <div class="container">
+        <div class="navbar">
+
+            <div class="logo">
+                <img src="images/Logo storee.jpg" width="125px">
+            </div>
+
+            <nav>
+                <ul id="menuitems">
+                    <li><a href="product details.html">HOME</a></li>
+                    <li><a href="products.html">PRODUCTS</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="account.html">ACCOUNT</a></li>
+                </ul>
+            </nav>
+
+            <img src="images/Screenshot_20251121_092607_Chrome.jpg" width="30px" height="30px">
+            <img src="images/Menu icon_Chrome.jpg" class="menu-icon" onclick="menutoggle()">
+        </div>
+<!---------------- cart iteam details---------------->
+
+    <div class="small-container cart-page">
+        <table>
+            <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+        </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                    <img src="images/headphoneswhite1.jpg">
+                    </div>
+                        <p>Headphones</p>
+                        <br>
+                        <small>Price: R199.99 </small>
+                        <br>
+                        <a href="remove"></a>
+                    <div>
+                </div>
+                </td>
+                <td><input type="number" value="1"></td>
+                <td>R199.99</td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="cart-info">
+                    <img src="images/smartwatch1.jpg">
+                    </div>
+                        <p>Smartwatch</p>
+                        <br>
+                        <small>Price: R189.99 </small>
+                        <br>
+                        <a href="remove"></a>
+                    <div>
+                </div>
+                </td>
+                <td><input type="number" value="1"></td>
+                <td>R189.99</td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="cart-info">
+                    <img src="images/btspeaker1.webp">
+                    </div>
+                        <p>Bluetooth Speaker</p>
+                        <br>
+                        <small>Price: R299.99 </small>
+                        <br>
+                        <a href="remove"></a>
+                    <div>
+                </div>
+                </td>
+                <td><input type="number" value="1"></td>
+                <td>R299.99</td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="cart-info">
+                    <img src="images/portablecharger2.jpg">
+                    </div>
+                        <p>Portablecharger</p>
+                        <br>
+                        <small>Price: R199.99 </small>
+                        <br>
+                        <a href="remove"></a>
+                    <div>
+                </div>
+                </td>
+                <td><input type="number" value="1"></td>
+                <td>R199.99</td>
+            </tr>
+             <tr>
+                <td>
+                    <div class="cart-info">
+                    <img src="images/fitness03.jpg">
+                    </div>
+                        <p>Fitness Tracker</p>
+                        <br>
+                        <small>Price: R189.99 </small>
+                        <br>
+                        <a href="remove"></a>
+                    <div>
+                </div>
+                </td>
+                <td><input type="number" value="1"></td>
+                <td>R189.99</td>
+            </tr>
+        </table>
+    <div class="total-price">
+    <table>
+        <tr>
+            <td>Subtotal</td>
+            <td>R1079.95</td>
+        </tr>
+        <tr>
+            <td>Tax</td>
+            <td>R161.99</td> 
+        </tr>
+        <tr>
+            <td>Total</td>
+            <td>R1241.94</td>
+        </tr>
+    </table>
+</div>
+
+    </div>
+        
+<!---------------- FOOTER ---------------->
+<div class="footer">
+    <div class="container">
+        <div class="row">
+
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p>Download App for Android and iOS mobile phones</p>
+                <p></p>app-store<p>
+                <p></p>google-play<p>
+            </div>
+
+            <div class="footer-col-2">
+                <img src="images/Logo storee.jpg">
+                <p>Our purpose is to make sport accessible to everyone.</p>
+            </div>
+
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Return Policy</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+
+            <div class="footer-col-4">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                    <li>YouTube</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2025 - Easy Tutorial</p>
+    </div>
+</div>
+
+<!---------------- js for toggle menu---------------->
+<script>
+  var menuitems = document.getElementById("menuitems");
+
+menuitems.style.maxHeight = "0px";
+
+function menutoggle() {
+    if (menuitems.style.maxHeight === "0px") {
+        menuitems.style.maxHeight = "200px";
+    } else {
+        menuitems.style.maxHeight = "0px";
+    }
+}
+
+
+</script>
+</script>
+</body>
+</html>
